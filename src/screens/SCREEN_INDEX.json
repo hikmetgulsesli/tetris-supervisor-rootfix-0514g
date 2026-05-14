@@ -1,0 +1,171 @@
+[
+  {
+    "screenId": "69bd749450fa49779ac94303525ec47a",
+    "title": "Pause Overlay",
+    "componentName": "PauseOverlay",
+    "file": "src/screens/PauseOverlay.tsx",
+    "buttons": 4,
+    "inputs": 0,
+    "links": 0,
+    "actions": [
+      {
+        "id": "resume-1",
+        "kind": "button",
+        "label": "Resume",
+        "index": 0
+      },
+      {
+        "id": "restart-2",
+        "kind": "button",
+        "label": "Restart",
+        "index": 1
+      },
+      {
+        "id": "settings-3",
+        "kind": "button",
+        "label": "Settings",
+        "index": 2
+      },
+      {
+        "id": "main-menu-4",
+        "kind": "button",
+        "label": "Main Menu",
+        "index": 3
+      }
+    ]
+  },
+  {
+    "screenId": "839ae44e35e74ca7901f54d9929074df",
+    "title": "Game Board",
+    "componentName": "GameBoard",
+    "file": "src/screens/GameBoard.tsx",
+    "buttons": 3,
+    "inputs": 0,
+    "links": 4,
+    "actions": [
+      {
+        "id": "button-1-1",
+        "kind": "button",
+        "label": "Button 1",
+        "index": 0
+      },
+      {
+        "id": "button-2-2",
+        "kind": "button",
+        "label": "Button 2",
+        "index": 1
+      },
+      {
+        "id": "button-3-3",
+        "kind": "button",
+        "label": "Button 3",
+        "index": 2
+      }
+    ]
+  },
+  {
+    "screenId": "aeba298254264d39b6d7053165630ed3",
+    "title": "Controls Help",
+    "componentName": "ControlsHelp",
+    "file": "src/screens/ControlsHelp.tsx",
+    "buttons": 4,
+    "inputs": 0,
+    "links": 4,
+    "actions": [
+      {
+        "id": "button-1-1",
+        "kind": "button",
+        "label": "Button 1",
+        "index": 0
+      },
+      {
+        "id": "button-2-2",
+        "kind": "button",
+        "label": "Button 2",
+        "index": 1
+      },
+      {
+        "id": "button-3-3",
+        "kind": "button",
+        "label": "Button 3",
+        "index": 2
+      },
+      {
+        "id": "execute-test-sequence-4",
+        "kind": "button",
+        "label": "Execute Test Sequence",
+        "index": 3
+      }
+    ]
+  },
+  {
+    "screenId": "b0d1065b206e4955941a075cb77ce0cb",
+    "title": "Game Over",
+    "componentName": "GameOver",
+    "file": "src/screens/GameOver.tsx",
+    "buttons": 2,
+    "inputs": 0,
+    "links": 0,
+    "actions": [
+      {
+        "id": "reboot-system-1",
+        "kind": "button",
+        "label": "Reboot System",
+        "index": 0
+      },
+      {
+        "id": "main-console-2",
+        "kind": "button",
+        "label": "Main Console",
+        "index": 1
+      }
+    ]
+  },
+  {
+    "screenId": "77748490a0464d14ab1e6ccbcc0cf371",
+    "title": "Main Menu",
+    "componentName": "MainMenu",
+    "file": "src/screens/MainMenu.tsx",
+    "buttons": 6,
+    "inputs": 0,
+    "links": 0,
+    "actions": [
+      {
+        "id": "button-1-1",
+        "kind": "button",
+        "label": "Button 1",
+        "index": 0
+      },
+      {
+        "id": "button-2-2",
+        "kind": "button",
+        "label": "Button 2",
+        "index": 1
+      },
+      {
+        "id": "new-game-3",
+        "kind": "button",
+        "label": "NEW GAME",
+        "index": 2
+      },
+      {
+        "id": "continue-4",
+        "kind": "button",
+        "label": "CONTINUE",
+        "index": 3
+      },
+      {
+        "id": "options-5",
+        "kind": "button",
+        "label": "OPTIONS",
+        "index": 4
+      },
+      {
+        "id": "controls-6",
+        "kind": "button",
+        "label": "CONTROLS",
+        "index": 5
+      }
+    ]
+  }
+]
