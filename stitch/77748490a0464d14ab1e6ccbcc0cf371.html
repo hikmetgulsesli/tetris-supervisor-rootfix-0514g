@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SUPERVISOR OS - Main Menu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#60130d",
+                        "surface-container-low": "#0d1c2f",
+                        "primary-fixed": "#6bff8f",
+                        "tertiary-fixed": "#ffdad5",
+                        "surface-variant": "#273649",
+                        "error": "#ffb4ab",
+                        "secondary": "#c4c7c9",
+                        "surface-container-high": "#1c2b3e",
+                        "on-primary": "#003915",
+                        "tertiary-container": "#ff8b7c",
+                        "on-secondary-fixed": "#191c1e",
+                        "inverse-primary": "#006e2f",
+                        "on-primary-fixed": "#002109",
+                        "background": "#051426",
+                        "surface-dim": "#051426",
+                        "surface-container": "#122033",
+                        "primary-fixed-dim": "#4ae176",
+                        "surface-container-lowest": "#010f21",
+                        "error-container": "#93000a",
+                        "secondary-container": "#464a4b",
+                        "secondary-fixed": "#e0e3e5",
+                        "on-primary-fixed-variant": "#005321",
+                        "on-tertiary-fixed-variant": "#7f2a21",
+                        "on-tertiary-fixed": "#410001",
+                        "on-secondary": "#2d3133",
+                        "primary-container": "#22c55e",
+                        "on-error-container": "#ffdad6",
+                        "on-surface-variant": "#bccbb9",
+                        "surface-container-highest": "#273649",
+                        "on-error": "#690005",
+                        "outline-variant": "#3d4a3d",
+                        "on-surface": "#d5e3fd",
+                        "on-secondary-container": "#b6b9bb",
+                        "surface-bright": "#2c3a4e",
+                        "inverse-surface": "#d5e3fd",
+                        "surface-tint": "#4ae176",
+                        "outline": "#869585",
+                        "inverse-on-surface": "#233144",
+                        "on-primary-container": "#004b1e",
+                        "tertiary-fixed-dim": "#ffb4a9",
+                        "primary": "#4be277",
+                        "surface": "#051426",
+                        "on-tertiary-container": "#76231b",
+                        "on-secondary-fixed-variant": "#444749",
+                        "tertiary": "#ffb5ab",
+                        "secondary-fixed-dim": "#c4c7c9",
+                        "on-background": "#d5e3fd"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "grid-unit": "4px",
+                        "gutter": "16px",
+                        "margin-desktop": "32px",
+                        "touch-target": "44px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Geist"],
+                        "headline-xl": ["Geist"],
+                        "body-md": ["Geist"],
+                        "label-md": ["JetBrains Mono"],
+                        "headline-lg-mobile": ["Geist"],
+                        "stats-lg": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "stats-lg": ["20px", { "lineHeight": "28px", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .neon-bloom {
+            box-shadow: 0 0 12px 2px rgba(75, 226, 119, 0.15);
+        }
+        .bg-grid-pattern {
+            background-image: 
+                linear-gradient(to right, #3d4a3d 1px, transparent 1px),
+                linear-gradient(to bottom, #3d4a3d 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col overflow-hidden font-body-md antialiased selection:bg-primary/30 selection:text-primary-fixed">
+<!-- Dimmed Game Background Overlay -->
+<div class="absolute inset-0 z-0">
+<!-- Structural Background Grid -->
+<div class="absolute inset-0 bg-grid-pattern opacity-30"></div>
+<!-- Blurred Gameplay Representation -->
+<div class="absolute inset-0 bg-cover bg-center opacity-40 blur-sm scale-105" data-alt="A blurred, abstract representation of a minimalist arcade puzzle game interface in dark mode. The scene features a faint, structural grid pattern receding into a deep, utilitarian navy-blue space. Sparse, geometric blocks in high-contrast neon green and pale red are faintly visible, out of focus, suggesting an active gameplay session paused in the background. The lighting is low and moody, mimicking the soft glow of a CRT monitor or a high-end mission control dashboard." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDWLTpoUouWoKaBZDhZbt52fjnLLIUbpmpp_bS2osdfgh0qqyz6TDM-y-7_ZlFwidWvNZSlgOzjbislEp3N8LxyDNEgrhfrAFZoYcZpN4TQ-phfwZ7tw0EAzj9uJHPzXO3AOw_-faZ1SwMPtOeZRZ8DbWdd20H3Vs_B6NvOLklcvmJnSVo8lT-SRF-Uf0wBTCpV28RQ-Bb_XY_FrIGiJKKSKruYk7dQQA5Yz4rjATfRq6hGs8zl0faZ7foA76w9dlw01LkXrA6Z-uA');">
+</div>
+<!-- Tonal Overlay for Readability -->
+<div class="absolute inset-0 bg-background/60"></div>
+</div>
+<!-- TopAppBar (Minimalist implementation for Main Menu) -->
+<header class="relative z-50 flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop h-touch-target border-b border-outline-variant bg-surface-container/80 backdrop-blur-md">
+<div class="flex items-center gap-gutter">
+<!-- Logo area using precise TopAppBar logic -->
+<span class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg font-bold tracking-tighter text-primary">SUPERVISOR_OS</span>
+</div>
+<!-- Trailing Actions (Disabled/Dimmed for Main Menu context) -->
+<div class="flex items-center gap-grid-unit text-on-surface-variant">
+<button class="h-touch-target w-touch-target flex items-center justify-center hover:bg-surface-variant hover:text-primary transition-colors rounded">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<button class="h-touch-target w-touch-target flex items-center justify-center hover:bg-surface-variant hover:text-primary transition-colors rounded">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+</button>
+</div>
+</header>
+<!-- Main Menu Canvas -->
+<main class="relative z-10 flex-1 flex items-center justify-center p-margin-mobile md:p-margin-desktop">
+<!-- HUD Menu Panel -->
+<div class="w-full max-w-sm bg-surface-container/90 backdrop-blur-xl border border-outline-variant rounded-lg p-margin-desktop flex flex-col gap-6 shadow-2xl shadow-background/50">
+<!-- System Status Header -->
+<div class="flex items-center justify-between border-b border-outline-variant pb-4 mb-2">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">System Status</span>
+<span class="font-stats-lg text-stats-lg text-primary">STANDBY</span>
+</div>
+<div class="h-2 w-2 rounded-full bg-primary animate-pulse"></div>
+</div>
+<!-- Navigation Actions -->
+<nav class="flex flex-col gap-4">
+<!-- Primary Action: New Game (Neon Bloom & Outline) -->
+<button class="group relative h-12 flex items-center justify-center border border-primary text-primary font-label-md text-label-md uppercase tracking-wider rounded transition-all duration-200 neon-bloom hover:bg-primary/10 active:scale-95 overflow-hidden">
+<div class="absolute inset-0 w-0 bg-primary/5 transition-all duration-300 ease-out group-hover:w-full"></div>
+<span class="relative z-10 flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="play_arrow">play_arrow</span>
+                        NEW GAME
+                    </span>
+</button>
+<!-- Neutral Action: Continue -->
+<button class="h-12 flex items-center justify-center bg-surface-container-high border border-outline-variant text-on-surface font-label-md text-label-md uppercase tracking-wider rounded transition-all duration-200 hover:border-primary/50 hover:text-primary active:scale-95">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="fast_forward">fast_forward</span>
+                        CONTINUE
+                    </span>
+</button>
+<!-- Neutral Action: Options -->
+<button class="h-12 flex items-center justify-center bg-surface-container-high border border-outline-variant text-on-surface font-label-md text-label-md uppercase tracking-wider rounded transition-all duration-200 hover:border-primary/50 hover:text-primary active:scale-95">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="tune">tune</span>
+                        OPTIONS
+                    </span>
+</button>
+<!-- Neutral Action: Controls -->
+<button class="h-12 flex items-center justify-center bg-surface-container-high border border-outline-variant text-on-surface font-label-md text-label-md uppercase tracking-wider rounded transition-all duration-200 hover:border-primary/50 hover:text-primary active:scale-95">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="gamepad">gamepad</span>
+                        CONTROLS
+                    </span>
+</button>
+</nav>
+<!-- Metadata Footer -->
+<div class="mt-4 pt-4 border-t border-outline-variant flex justify-between items-center opacity-70">
+<span class="font-label-md text-[10px] text-on-surface-variant uppercase tracking-widest">Build V.1.0.4</span>
+<span class="font-label-md text-[10px] text-on-surface-variant uppercase tracking-widest flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]" data-icon="terminal">terminal</span>
+                    Ready
+                </span>
+</div>
+</div>
+</main>
+</body></html>
