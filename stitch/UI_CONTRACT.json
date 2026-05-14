@@ -1,0 +1,365 @@
+[
+  {
+    "screenId": "69bd749450fa49779ac94303525ec47a",
+    "screenTitle": "Pause Overlay",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "button",
+        "label": "Resume",
+        "line": 186
+      },
+      {
+        "type": "button",
+        "label": "Restart",
+        "line": 191
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 196
+      },
+      {
+        "type": "button",
+        "label": "Main Menu",
+        "line": 201
+      }
+    ],
+    "navigation": [],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Resume",
+        "line": 186
+      },
+      {
+        "type": "button",
+        "label": "Restart",
+        "line": 191
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 196
+      },
+      {
+        "type": "button",
+        "label": "Main Menu",
+        "line": 201
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 4,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "839ae44e35e74ca7901f54d9929074df",
+    "screenTitle": "Game Board",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "MISSION",
+        "href": "#",
+        "line": 173
+      },
+      {
+        "type": "link",
+        "label": "STATS",
+        "href": "#",
+        "line": 178
+      },
+      {
+        "type": "link",
+        "label": "ARCHIVE",
+        "href": "#",
+        "line": 183
+      },
+      {
+        "type": "link",
+        "label": "SYSTEM",
+        "href": "#",
+        "line": 188
+      },
+      {
+        "type": "button",
+        "label": "pause",
+        "line": 199
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 202
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 205
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "MISSION",
+        "href": "#",
+        "line": 173
+      },
+      {
+        "type": "link",
+        "label": "STATS",
+        "href": "#",
+        "line": 178
+      },
+      {
+        "type": "link",
+        "label": "ARCHIVE",
+        "href": "#",
+        "line": 183
+      },
+      {
+        "type": "link",
+        "label": "SYSTEM",
+        "href": "#",
+        "line": 188
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "pause",
+        "line": 199
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 202
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 205
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 7,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "aeba298254264d39b6d7053165630ed3",
+    "screenTitle": "Controls Help",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "MISSION",
+        "href": "#",
+        "line": 121
+      },
+      {
+        "type": "link",
+        "label": "STATS",
+        "href": "#",
+        "line": 125
+      },
+      {
+        "type": "link",
+        "label": "ARCHIVE",
+        "href": "#",
+        "line": 129
+      },
+      {
+        "type": "link",
+        "label": "SYSTEM",
+        "href": "#",
+        "line": 134
+      },
+      {
+        "type": "button",
+        "label": "pause",
+        "line": 159
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 162
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 165
+      },
+      {
+        "type": "button",
+        "label": "Execute Test Sequence",
+        "line": 269
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "MISSION",
+        "href": "#",
+        "line": 121
+      },
+      {
+        "type": "link",
+        "label": "STATS",
+        "href": "#",
+        "line": 125
+      },
+      {
+        "type": "link",
+        "label": "ARCHIVE",
+        "href": "#",
+        "line": 129
+      },
+      {
+        "type": "link",
+        "label": "SYSTEM",
+        "href": "#",
+        "line": 134
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "pause",
+        "line": 159
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 162
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 165
+      },
+      {
+        "type": "button",
+        "label": "Execute Test Sequence",
+        "line": 269
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 8,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "b0d1065b206e4955941a075cb77ce0cb",
+    "screenTitle": "Game Over",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "button",
+        "label": "Reboot System",
+        "line": 161
+      },
+      {
+        "type": "button",
+        "label": "Main Console",
+        "line": 165
+      }
+    ],
+    "navigation": [],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Reboot System",
+        "line": 161
+      },
+      {
+        "type": "button",
+        "label": "Main Console",
+        "line": 165
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 2,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "77748490a0464d14ab1e6ccbcc0cf371",
+    "screenTitle": "Main Menu",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 132
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 135
+      },
+      {
+        "type": "button",
+        "label": "NEW GAME",
+        "line": 155
+      },
+      {
+        "type": "button",
+        "label": "CONTINUE",
+        "line": 163
+      },
+      {
+        "type": "button",
+        "label": "OPTIONS",
+        "line": 170
+      },
+      {
+        "type": "button",
+        "label": "CONTROLS",
+        "line": 177
+      }
+    ],
+    "navigation": [],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 132
+      },
+      {
+        "type": "button",
+        "label": "help",
+        "line": 135
+      },
+      {
+        "type": "button",
+        "label": "NEW GAME",
+        "line": 155
+      },
+      {
+        "type": "button",
+        "label": "CONTINUE",
+        "line": 163
+      },
+      {
+        "type": "button",
+        "label": "OPTIONS",
+        "line": 170
+      },
+      {
+        "type": "button",
+        "label": "CONTROLS",
+        "line": 177
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 6,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  }
+]
